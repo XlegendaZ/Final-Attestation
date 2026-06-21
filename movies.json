@@ -1,0 +1,14 @@
+[
+  {
+    "title": "test",
+    "genre": "test",
+    "year": 1000,
+    "rating": 10.0
+  },
+  {
+    "title": "Человек паук",
+    "genre": "Боевик",
+    "year": 2000,
+    "rating": 10.0
+  }
+]
